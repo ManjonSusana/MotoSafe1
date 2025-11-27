@@ -1,0 +1,7 @@
+path: C:\Project_MotoSafe\dataset
+
+train: images/train
+val: images/valid
+
+names:
+  0: helmet
